@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Супер-герої DC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Супер-герої DC</h1>
+    <button onclick="changeTheme()">Змінити тему</button>
+</header>
+
+<main>
+    <div class="hero-card" onclick="showInfo('Бетмен - герой Готема без суперсил.')">
+        <h2>Бетмен</h2>
+    </div>
+
+    <div class="hero-card" onclick="showInfo('Супермен - криптонець із надлюдськими здібностями.')">
+        <h2>Супермен</h2>
+    </div>
+
+    <div class="hero-card" onclick="showInfo('Диво-жінка - амазонка з божественною силою.')">
+        <h2>Диво-жінка</h2>
+    </div>
+</main>
+
+<p id="info"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
